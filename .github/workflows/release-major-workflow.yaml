@@ -1,11 +1,15 @@
 ---
 name: Release Major
 on: [workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     steps:
-      - uses: cliffano/release-action@v1.4.0
+      - uses: cliffano/release-action@9d5f00f28fb1de18207654d57594ae1f543caa27 # v2.3.0
         with:
           release_type: 'major'
+          release_branch: 'release/${{ github.run_id }}'
+          create_pull_request: 'true'
           github_token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
