@@ -78,7 +78,7 @@ test | /home/runner/work/ae86/ae86/node_modules/mocha/bin/mocha.js --colors --re
   [32m  [32m✔[39m[0m[90m should return error message when file does not exist in sitemap[0m
 
 
-[92m [0m[32m 42 passing[0m[90m (93ms)[0m
+[92m [0m[32m 42 passing[0m[90m (77ms)[0m
 
 SUCCESS | exit code 0
 --------------|---------|----------|---------|---------|-------------------
