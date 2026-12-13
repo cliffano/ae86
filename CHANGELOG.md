@@ -1,5 +1,4 @@
 # Changelog
-
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
@@ -7,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 4.1.0 - 2026-12-13
 ### Added
 - Add Suntory as build Makefile
 
@@ -16,14 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Makefile-extras target to fit Suntory run hook
 - Shift Bob to dev dependency
 
+### Removed
+- Remove node 20 support
+
 ### Fixed
 - Fix CI complexity parser compatibility by deriving ESM dirname via `fileURLToPath()`
 
 ### Security
 - Fix example templates to use https and with SHA256 integrity
-
-### Removed
-- Remove node 20 support
 
 ## 4.0.0 - 2025-06-29
 ### Changed
