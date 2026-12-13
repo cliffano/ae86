@@ -1,4 +1,4 @@
-test | /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/bob/node_modules/.bin/mocha --colors --reporter spec --recursive test/
+test | /home/runner/work/ae86/ae86/node_modules/mocha/bin/mocha.js --colors --reporter spec --recursive test/
 
 [0m[0m
 [0m  ae86 - init[0m
@@ -78,7 +78,7 @@ test | /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/bob/node_modules/.
   [32m  [32m✔[39m[0m[90m should return error message when file does not exist in sitemap[0m
 
 
-[92m [0m[32m 42 passing[0m[90m (89ms)[0m
+[92m [0m[32m 42 passing[0m[90m (99ms)[0m
 
 SUCCESS | exit code 0
 --------------|---------|----------|---------|---------|-------------------
