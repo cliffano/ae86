@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Upgrade Suntory to 1.16.0
+
 ## 4.1.0 - 2026-12-13
 ### Added
 - Add Suntory as build Makefile
