@@ -1,0 +1,38 @@
+npm notice
+npm notice 📦  ae86@4.1.1-pre.0
+npm notice Tarball Contents
+npm notice 34.1kB AGENTS.md
+npm notice 3.6kB CHANGELOG.md
+npm notice 1.1kB LICENSE
+npm notice 8.7kB Makefile
+npm notice 203B Makefile-extras
+npm notice 8.0kB README.md
+npm notice 65B bin/ae86.js
+npm notice 1.1kB conf/commands.json
+npm notice 804B examples/layouts/alternative.html
+npm notice 800B examples/layouts/default.html
+npm notice 33B examples/pages/about/team.html
+npm notice 33B examples/pages/index.html
+npm notice 240B examples/params.js
+npm notice 702B examples/partials/common/nav.html
+npm notice 247B examples/partials/footer.html
+npm notice 76B examples/partials/header.html
+npm notice 0B examples/static/scripts/global.js
+npm notice 531B examples/static/styles/global.css
+npm notice 3.4kB lib/ae86.js
+npm notice 1.1kB lib/cli.js
+npm notice 5.2kB lib/engine.js
+npm notice 2.2kB lib/functions.js
+npm notice 1.3kB package.json
+npm notice 401B suntory.yml
+npm notice Tarball Details
+npm notice name: ae86
+npm notice version: 4.1.1-pre.0
+npm notice filename: ae86-4.1.1-pre.0.tgz
+npm notice package size: 23.9 kB
+npm notice unpacked size: 73.8 kB
+npm notice shasum: dbeb5fb4cd563a5f53cf5608241bf26537299e78
+npm notice integrity: sha512-93Rb/pm9lFiDR[...]b7ECRR6RziJ8Q==
+npm notice total files: 24
+npm notice
+ae86-4.1.1-pre.0.tgz

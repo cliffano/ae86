@@ -1,0 +1,52 @@
+- Loading renderer
+[32m✔[39m Loading renderer (380ms)
+- Validating options
+[32m✔[39m Validating options (1ms)
+- Reading sources & docs
+[32m✔[39m Reading sources & docs (1ms)
+- Resolving prose images
+[32m✔[39m Resolving prose images (2ms)
+- Generating pages
+[32m✔[39m Generating pages (62ms)
+- Rendering site
+[32m✔[39m Rendering site (665ms)
+- Cleaning output
+[32m✔[39m Cleaning output (29ms)
+- Writing files
+[32m✔[39m Writing files (8ms)
+clean-jsdoc-theme — build complete in 0.66s
+Output: .bob/doc/jsdoc/  (9 pages, 22 assets)
+
+  Route                                            Size    (gzip)
+─────────────────────────────────────────────────────────────────
+  /                                            104.9 kB   10.5 kB
+  /ae86                                         36.0 kB    5.8 kB
+  /engine                                       32.4 kB    5.8 kB
+  /global                                       27.2 kB    5.4 kB
+  /source                                       14.5 kB    3.7 kB
+  /source/ae86-js                               16.6 kB    4.6 kB
+  /source/cli-js                                14.2 kB    3.8 kB
+  /source/engine-js                             18.4 kB    5.0 kB
+  /source/functions-js                          15.3 kB    4.2 kB
+─────────────────────────────────────────────────────────────────
+  Assets
+  _assets/styles.mxy6na41-64e70e3c.css          45.0 kB    8.5 kB
+  _assets/search-index.mxy6na41-64e70e3c.json    8.9 kB    2.6 kB
+  _islands/theme-toggle-4W6SMI5A.js               818 B     451 B
+  _islands/settings-L67AN32P.js                   814 B     447 B
+  _islands/code-viewer-JHS3I6AM.js                880 B     467 B
+  _islands/embed-UXLVSMFU.js                      899 B     524 B
+  _islands/playground-KXSF5HFW.js                 957 B     526 B
+  _islands/tabs-NRSQKCSU.js                      1.7 kB     775 B
+  _islands/sidebar-UHD33MBF.js                    818 B     449 B
+  _islands/mobile-nav-IHXMZTUN.js                 816 B     450 B
+  _islands/toc-2I2QOAUS.js                        809 B     444 B
+  _islands/toc-mobile-KB7QXA4L.js                 816 B     449 B
+  _islands/cmdk-KDMFKD5R.js                       815 B     448 B
+  _islands/code-tabs-OK23IAQP.js                  820 B     450 B
+  _islands/copy-btn-WEQK2ISB.js                   706 B     442 B
+  _islands/copy-page-RJESVUKM.js                  815 B     450 B
+  _islands/chunk-VUN7Q2EE.js                   593.3 kB  138.6 kB
+  _assets/avatar.4acd26ae.jpg                    3.1 kB    3.1 kB
+─────────────────────────────────────────────────────────────────
+  HTML 279.3 kB · Markdown 11.7 kB · Assets 662.7 kB · Total 953.8 kB
