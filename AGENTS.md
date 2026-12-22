@@ -91,7 +91,7 @@ make lint              # Run static analysis using ESLint (bob lint)
 make test              # Run unit tests using Mocha (bob test)
 make test-examples     # Run example shell scripts using bash
 make coverage          # Generate coverage reports using c8 (bob coverage)
-make complexity        # Run complexity analysis (bob complexity)
+make complexity        # Run complexity analysis using ESLint (bob complexity)
 make doc               # Generate documentation using JSDoc (bob doc)
 make package           # Build package (bob package)
 make install           # Link package locally using npm link
@@ -868,7 +868,7 @@ The Makefile (Suntory) orchestrates standard build targets, with `make ci` runni
 - lint              # 4. Static analysis (eslint)
 - test              # 5. Unit tests (mocha)
 - coverage          # 6. Coverage reports (c8)
-- complexity        # 7. Complexity analysis
+- complexity        # 7. Complexity analysis (eslint)
 - doc               # 8. Generate documentation (jsdoc)
 - package           # 9. Build distribution
 - reinstall         # 10. Clean install from package

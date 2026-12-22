@@ -253,7 +253,7 @@ And generate the web site with `bob site` command.
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://cliffano.github.io/ae86/complexity/plato/index.html)
+* [Code complexity report](https://cliffano.github.io/ae86/complexity/eslint.txt)
 * [Unit tests report](https://cliffano.github.io/ae86/test/mocha.txt)
 * [Test coverage report](https://cliffano.github.io/ae86/coverage/c8/index.html)
 * [Integration tests report](https://cliffano.github.io/ae86/test-integration/cmdt.txt)
