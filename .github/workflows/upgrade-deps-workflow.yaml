@@ -7,14 +7,19 @@ jobs:
   build:
     runs-on: ubuntu-26.04
     steps:
+      # Check out the repository with a personal access token, so that the pushed changes can trigger workflows
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
+      # Set up Node.js 26
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26'
+      # Install dependencies
       - run: make deps
+      # Upgrade dependencies in package.json and refresh the lockfile, then build
       - run: npm exec --no -- bob updep build
+      # Commit the changes to a new branch, then open a pull request for it
       - uses: cliffano/save-changes-action@6544a7118505e9b97c5b0d4a811a6f2a31f2a12e # v2.1.0
         with:
           message: "Upgrade dependencies to latest"

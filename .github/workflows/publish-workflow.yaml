@@ -15,11 +15,14 @@ jobs:
     outputs:
       hashes: ${{ steps.hash.outputs.hashes }}
     steps:
+      # Check out the repository
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Set up Node.js 26 with the npm registry for publishing
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26'
           registry-url: https://registry.npmjs.org
+      # Install dependencies
       - run: make deps
       - name: Publish package to npm
         run: |
@@ -30,6 +33,7 @@ jobs:
         run: |
           cd stage/publish/
           echo "hashes=$(sha256sum *.tgz | base64 -w0)" >> "$GITHUB_OUTPUT"
+      # Upload the package artifact for the later jobs
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: package
@@ -41,6 +45,7 @@ jobs:
       contents: write
     runs-on: ubuntu-slim
     steps:
+      # Download the package artifact uploaded by the build job
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: package

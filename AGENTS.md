@@ -85,6 +85,7 @@ make clean             # Remove temporary files using bob clean
 make stage             # Create stage directory using mkdir
 make deps              # Install dependencies, including bob, using npm ci
 make deps-upgrade      # Upgrade dependencies and refresh package-lock.json using bob updep
+make deps-override     # Sync overrides of vulnerable sub-dependencies using pkjutil sync-overrides, then npm install
 make rmdeps            # Remove node_modules using bob rmdep
 make style             # Check/format code using Prettier (bob style)
 make lint              # Run static analysis using ESLint (bob lint)

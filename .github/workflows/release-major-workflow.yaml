@@ -7,6 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-slim
     steps:
+      # Release a new major version on a release branch, then open a pull request for it
       - uses: cliffano/release-action@9d5f00f28fb1de18207654d57594ae1f543caa27 # v2.3.0
         with:
           release_type: 'major'
