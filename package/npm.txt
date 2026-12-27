@@ -1,7 +1,7 @@
 npm notice
 npm notice 📦  ae86@4.1.1-pre.0
 npm notice Tarball Contents
-npm notice 34.1kB AGENTS.md
+npm notice 34.2kB AGENTS.md
 npm notice 3.6kB CHANGELOG.md
 npm notice 1.1kB LICENSE
 npm notice 8.7kB Makefile
@@ -29,10 +29,10 @@ npm notice Tarball Details
 npm notice name: ae86
 npm notice version: 4.1.1-pre.0
 npm notice filename: ae86-4.1.1-pre.0.tgz
-npm notice package size: 23.9 kB
-npm notice unpacked size: 73.8 kB
-npm notice shasum: dbeb5fb4cd563a5f53cf5608241bf26537299e78
-npm notice integrity: sha512-93Rb/pm9lFiDR[...]b7ECRR6RziJ8Q==
+npm notice package size: 24.0 kB
+npm notice unpacked size: 73.9 kB
+npm notice shasum: e6cdab209b15bc7373db121470cbc76218e00f70
+npm notice integrity: sha512-g9aHL0yoGpaYx[...]ppxkLtVW4niEQ==
 npm notice total files: 24
 npm notice
 ae86-4.1.1-pre.0.tgz
