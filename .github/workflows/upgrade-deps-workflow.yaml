@@ -17,8 +17,13 @@ jobs:
           node-version: '26'
       # Install dependencies
       - run: make deps
-      # Upgrade dependencies in package.json and refresh the lockfile, then build
-      - run: npm exec --no -- bob updep build
+      # Upgrade dependencies in package.json and refresh the lockfile
+      - run: npm exec --no -- bob updep
+      # Install the upgraded dependencies, including Bob itself
+      - run: make deps
+      # Build in a separate run, so that it uses the upgraded Bob, since a run
+      # prepares all its commands before an upgraded Bob is installed
+      - run: npm exec --no -- bob build
       # Commit the changes to a new branch, then open a pull request for it
       - uses: cliffano/save-changes-action@6544a7118505e9b97c5b0d4a811a6f2a31f2a12e # v2.1.0
         with:
