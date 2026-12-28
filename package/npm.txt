@@ -31,8 +31,8 @@ npm notice version: 4.1.1-pre.0
 npm notice filename: ae86-4.1.1-pre.0.tgz
 npm notice package size: 24.7 kB
 npm notice unpacked size: 75.9 kB
-npm notice shasum: 23de83cff71d92c72e4f79ff30c96568ca8fb8c0
-npm notice integrity: sha512-nZ60oP7gpbTYz[...]PyVuUB0V5PUDA==
+npm notice shasum: e09d72800c1fdd7cd25faeb75603f2150956531f
+npm notice integrity: sha512-huHNQNf6gRdUE[...]vQrs6BGyHceDQ==
 npm notice total files: 24
 npm notice
 ae86-4.1.1-pre.0.tgz

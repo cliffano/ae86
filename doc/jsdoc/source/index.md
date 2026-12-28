@@ -5,7 +5,7 @@ kind: guide
 
 # Source Files
 
-- [ae86.js](/source/ae86-js/)
-- [cli.js](/source/cli-js/)
-- [engine.js](/source/engine-js/)
-- [functions.js](/source/functions-js/)
+- [ae86.js](/ae86/doc/jsdoc/source/ae86-js/)
+- [cli.js](/ae86/doc/jsdoc/source/cli-js/)
+- [engine.js](/ae86/doc/jsdoc/source/engine-js/)
+- [functions.js](/ae86/doc/jsdoc/source/functions-js/)

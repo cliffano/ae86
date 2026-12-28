@@ -4,7 +4,7 @@ kind: index
 description: AE86 is an old school static website generator written in Node.js .
 ---
 
-![Avatar](/_assets/avatar.4acd26ae.jpg)
+![Avatar](/ae86/doc/jsdoc/_assets/avatar.4acd26ae.jpg)
 
 [![Build Status](https://github.com/cliffano/ae86/workflows/CI/badge.svg)](https://github.com/cliffano/ae86/actions?query=workflow%3ACI) [![Code Scanning Status](https://github.com/cliffano/ae86/workflows/CodeQL/badge.svg)](https://github.com/cliffano/ae86/actions?query=workflow%3ACodeQL) [![Coverage Status](https://coveralls.io/repos/github/cliffano/ae86/badge.svg?branch=main)](https://coveralls.io/r/cliffano/ae86?branch=main) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cliffano/ae86/badge)](https://scorecard.dev/viewer/?uri=github.com/cliffano/ae86) [![Published Version](https://img.shields.io/npm/v/ae86.svg)](https://www.npmjs.com/package/ae86) [![Dependencies Status](https://img.shields.io/badge/dependencies-npmgraph-blue)](https://npmgraph.js.org/?q=ae86#color=outdated) [![Security Status](https://snyk.io/test/github/cliffano/ae86/badge.svg)](https://snyk.io/test/github/cliffano/ae86)
 

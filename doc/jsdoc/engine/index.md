@@ -7,7 +7,7 @@ description: class Engine
 
 # Engine
 
-<SourceLink href="/source/engine-js/#L20" label="engine.js:20" />
+<SourceLink href="/ae86/doc/jsdoc/source/engine-js/#L20" label="engine.js:20" />
 
 class Engine
 
@@ -27,7 +27,7 @@ class Engine
 
 <MemberHeading id="compile" depth="3" name="compile" sig="compile(dir:: String, cb:: function)" />
 
-<MemberMeta sourceHref="/source/engine-js/#L40" sourceLabel="engine.js:40" />
+<MemberMeta sourceHref="/ae86/doc/jsdoc/source/engine-js/#L40" sourceLabel="engine.js:40" />
 
 Compile all template files (identified by file extension) in a directory. This can be done in parallel because compiling a template does not depend on other templates.
 
@@ -48,7 +48,7 @@ Compile all template files (identified by file extension) in a directory. This c
 )"
 />
 
-<MemberMeta sourceHref="/source/engine-js/#L74" sourceLabel="engine.js:74" />
+<MemberMeta sourceHref="/ae86/doc/jsdoc/source/engine-js/#L74" sourceLabel="engine.js:74" />
 
 Compile all template files (identified by file extension) in a directory. This can be done in parallel because compiling a template does not depend on other templates.
 
