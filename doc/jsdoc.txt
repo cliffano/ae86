@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (385ms)
+[32m✔[39m Loading renderer (501ms)
 - Validating options
-[32m✔[39m Validating options (1ms)
+[32m✔[39m Validating options (2ms)
 - Reading sources & docs
 [32m✔[39m Reading sources & docs (2ms)
 - Resolving prose images
-[32m✔[39m Resolving prose images (2ms)
+[32m✔[39m Resolving prose images (3ms)
 - Generating pages
-[32m✔[39m Generating pages (63ms)
+[32m✔[39m Generating pages (88ms)
 - Rendering site
-[32m✔[39m Rendering site (619ms)
+[32m✔[39m Rendering site (880ms)
 - Cleaning output
-[32m✔[39m Cleaning output (31ms)
+[32m✔[39m Cleaning output (34ms)
 - Writing files
-[32m✔[39m Writing files (61ms)
-clean-jsdoc-theme — build complete in 0.62s
+[32m✔[39m Writing files (7ms)
+clean-jsdoc-theme — build complete in 0.88s
 Output: .bob/doc/jsdoc/  (9 pages, 22 assets)
 
   Route                                            Size    (gzip)
@@ -25,13 +25,13 @@ Output: .bob/doc/jsdoc/  (9 pages, 22 assets)
   /global                                       27.2 kB    5.4 kB
   /source                                       14.5 kB    3.7 kB
   /source/ae86-js                               16.6 kB    4.6 kB
-  /source/cli-js                                14.2 kB    3.8 kB
+  /source/cli-js                                14.2 kB    3.9 kB
   /source/engine-js                             18.4 kB    5.0 kB
   /source/functions-js                          15.3 kB    4.2 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.my5olqfi-64e70e3c.css          45.0 kB    8.5 kB
-  _assets/search-index.my5olqfi-64e70e3c.json    8.9 kB    2.6 kB
+  _assets/styles.my6z1ykr-64e70e3c.css          45.0 kB    8.5 kB
+  _assets/search-index.my6z1ykr-64e70e3c.json    8.9 kB    2.6 kB
   _islands/theme-toggle-4W6SMI5A.js               818 B     451 B
   _islands/settings-L67AN32P.js                   814 B     447 B
   _islands/code-viewer-JHS3I6AM.js                880 B     467 B
