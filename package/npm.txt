@@ -1,8 +1,8 @@
 npm notice
-npm notice 📦  ae86@4.2.0
+npm notice 📦  ae86@4.2.1-pre.0
 npm notice Tarball Contents
 npm notice 36.3kB AGENTS.md
-npm notice 3.6kB CHANGELOG.md
+npm notice 3.7kB CHANGELOG.md
 npm notice 1.1kB LICENSE
 npm notice 8.7kB Makefile
 npm notice 203B Makefile-extras
@@ -27,12 +27,12 @@ npm notice 1.3kB package.json
 npm notice 401B suntory.yml
 npm notice Tarball Details
 npm notice name: ae86
-npm notice version: 4.2.0
-npm notice filename: ae86-4.2.0.tgz
+npm notice version: 4.2.1-pre.0
+npm notice filename: ae86-4.2.1-pre.0.tgz
 npm notice package size: 24.7 kB
-npm notice unpacked size: 75.9 kB
-npm notice shasum: bcce8a2d02cf3de071984d4384c1029b0f63c62c
-npm notice integrity: sha512-kZHLi6brKQqfN[...]sRqZbD3FIi06Q==
+npm notice unpacked size: 76.0 kB
+npm notice shasum: 59232b1270ca2bfda224f3ff10d625020ae6b2fd
+npm notice integrity: sha512-UqlIphTPsWK9h[...]VPBY8MmPq5B+Q==
 npm notice total files: 24
 npm notice
-ae86-4.2.0.tgz
+ae86-4.2.1-pre.0.tgz
