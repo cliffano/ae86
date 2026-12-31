@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (507ms)
+[32m✔[39m Loading renderer (759ms)
 - Validating options
 [32m✔[39m Validating options (1ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (4ms)
+[32m✔[39m Reading sources & docs (2ms)
 - Resolving prose images
-[32m✔[39m Resolving prose images (3ms)
+[32m✔[39m Resolving prose images (2ms)
 - Generating pages
-[32m✔[39m Generating pages (88ms)
+[32m✔[39m Generating pages (97ms)
 - Rendering site
-[32m✔[39m Rendering site (892ms)
+[32m✔[39m Rendering site (939ms)
 - Cleaning output
 [32m✔[39m Cleaning output (33ms)
 - Writing files
-[32m✔[39m Writing files (7ms)
-clean-jsdoc-theme — build complete in 0.89s
+[32m✔[39m Writing files (9ms)
+clean-jsdoc-theme — build complete in 0.94s
 Output: .bob/doc/jsdoc/  (9 pages, 22 assets)
 
   Route                                            Size    (gzip)
@@ -30,8 +30,8 @@ Output: .bob/doc/jsdoc/  (9 pages, 22 assets)
   /source/functions-js                          15.7 kB    4.3 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.myatxs69-64e70e3c.css          45.0 kB    8.5 kB
-  _assets/search-index.myatxs69-64e70e3c.json    8.9 kB    2.6 kB
+  _assets/styles.myaufjph-64e70e3c.css          45.0 kB    8.5 kB
+  _assets/search-index.myaufjph-64e70e3c.json    8.9 kB    2.6 kB
   _islands/theme-toggle-PECQEN3N.js               818 B     449 B
   _islands/settings-SCMG5BHQ.js                   814 B     446 B
   _islands/code-viewer-HLU52REY.js                880 B     467 B
